@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>桜散り — Cherry Blossom Scroll</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f5ece0;
+      cursor: default;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    canvas {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      touch-action: none;
+    }
+    .attribution {
+      position: fixed;
+      bottom: 16px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 12px;
+      color: #8b7355;
+      z-index: 10;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-mcASUFYB.js"></script>
+</head>
+<body>
+  <canvas id="scroll"></canvas>
+  <div class="attribution">桜散り — Cherry Blossom Scroll</div>
+</body>
+</html>
